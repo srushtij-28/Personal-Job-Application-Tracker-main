@@ -1,0 +1,21 @@
+Features
+Add job applications.
+View all applications.
+Update application status.
+Search by company or job title.
+Track interview dates.
+Filter applications by status.
+Delete application records.
+Display application statistics.
+Store all records in JSON.
+
+1. Folder structure:
+Job_Application_Tracker/
+│
+├── main.py
+├── job_manager.py
+├── storage.py
+├── jobs.json
+├── requirements.txt
+├── .gitignore
+└── README.md
